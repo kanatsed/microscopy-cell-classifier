@@ -1,0 +1,76 @@
+{
+  "run_name": "raw_bf_df",
+  "macro_f1_before": [
+    0.6390267043985234,
+    0.02434435799763256
+  ],
+  "macro_f1_after": [
+    0.6495282214084603,
+    0.04209058221215245
+  ],
+  "accuracy_before": [
+    0.8003778795553999,
+    0.00835929445928952
+  ],
+  "accuracy_after": [
+    0.8049647925014375,
+    0.008540849670779695
+  ],
+  "pooled_macro_f1_before": 0.6411774126350915,
+  "pooled_macro_f1_after": 0.6541593082311944,
+  "per_class_f1_before": {
+    "Anaphase": 0.32,
+    "G1": 0.8805500846549877,
+    "G2": 0.8205219454329774,
+    "Metaphase": 0.20833333333333334,
+    "Prophase": 0.6322282189668466,
+    "S": 0.6636453430945326,
+    "Telophase": 0.9629629629629629
+  },
+  "per_class_f1_after": {
+    "Anaphase": 0.3,
+    "G1": 0.8827377263650761,
+    "G2": 0.8263451716355862,
+    "Metaphase": 0.23255813953488372,
+    "Prophase": 0.6708074534161491,
+    "S": 0.6666666666666666,
+    "Telophase": 1.0
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "test_macro_f1_before": 0.6262624047725402,
+      "test_macro_f1_after": 0.6912527206377936,
+      "test_accuracy_before": 0.8077161450263403,
+      "test_accuracy_after": 0.8109699411217849
+    },
+    {
+      "fold": 2,
+      "test_macro_f1_before": 0.6777527054793913,
+      "test_macro_f1_after": 0.7016564196545384,
+      "test_accuracy_before": 0.8058267472493414,
+      "test_accuracy_after": 0.8076863474353014
+    },
+    {
+      "fold": 3,
+      "test_macro_f1_before": 0.6548213120964986,
+      "test_macro_f1_after": 0.6171819539882052,
+      "test_accuracy_before": 0.802882380288238,
+      "test_accuracy_after": 0.8129552146288548
+    },
+    {
+      "fold": 4,
+      "test_macro_f1_before": 0.6086790192751318,
+      "test_macro_f1_after": 0.5917379837879524,
+      "test_accuracy_before": 0.8011777467844413,
+      "test_accuracy_after": 0.8042770804277081
+    },
+    {
+      "fold": 5,
+      "test_macro_f1_before": 0.6276180803690549,
+      "test_macro_f1_after": 0.645812028973812,
+      "test_accuracy_before": 0.7842863784286378,
+      "test_accuracy_after": 0.7889353788935379
+    }
+  ]
+}

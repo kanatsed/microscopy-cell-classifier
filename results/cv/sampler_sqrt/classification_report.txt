@@ -1,0 +1,13 @@
+              precision    recall  f1-score   support
+
+    Anaphase       0.00      0.00      0.00        15
+          G1       0.83      0.85      0.84     14333
+          G2       0.73      0.76      0.74      8601
+   Metaphase       0.00      0.00      0.00        68
+    Prophase       0.36      0.08      0.13       606
+           S       0.56      0.56      0.56      8616
+   Telophase       0.80      0.59      0.68        27
+
+    accuracy                           0.73     32266
+   macro avg       0.47      0.41      0.42     32266
+weighted avg       0.72      0.73      0.72     32266

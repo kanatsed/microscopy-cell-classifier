@@ -1,0 +1,126 @@
+{
+  "run_name": "long_bn_dihedral",
+  "macro_f1_before": [
+    0.6058526948655623,
+    0.035119329981254915
+  ],
+  "macro_f1_after": [
+    0.6047899543931596,
+    0.032309212459587025
+  ],
+  "accuracy_before": [
+    0.7934048158573704,
+    0.005580233555688446
+  ],
+  "accuracy_after": [
+    0.792474924522774,
+    0.004695001174802009
+  ],
+  "pooled_macro_f1_before": 0.6104556803436311,
+  "pooled_macro_f1_after": 0.6099655848370251,
+  "per_class_f1_before": {
+    "Anaphase": 0.19047619047619047,
+    "G1": 0.874398679728923,
+    "G2": 0.81753663003663,
+    "Metaphase": 0.20512820512820512,
+    "Prophase": 0.6258503401360545,
+    "S": 0.6507088078085057,
+    "Telophase": 0.9090909090909091
+  },
+  "per_class_f1_after": {
+    "Anaphase": 0.19047619047619047,
+    "G1": 0.8740698945586628,
+    "G2": 0.8116642120765832,
+    "Metaphase": 0.2,
+    "Prophase": 0.6248941574936494,
+    "S": 0.6595637301631806,
+    "Telophase": 0.9090909090909091
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "tuning_images": 15403,
+      "biases": {
+        "Anaphase": 0.0,
+        "G1": 0.5,
+        "G2": 0.0,
+        "Metaphase": 0.0,
+        "Prophase": 0.0,
+        "S": 0.25,
+        "Telophase": 0.0
+      },
+      "test_macro_f1_before": 0.6103793751191292,
+      "test_macro_f1_after": 0.611075434747056,
+      "test_accuracy_before": 0.79361636194608,
+      "test_accuracy_after": 0.7965602726991013
+    },
+    {
+      "fold": 2,
+      "tuning_images": 15480,
+      "biases": {
+        "Anaphase": 0.0,
+        "G1": 0.0,
+        "G2": 0.0,
+        "Metaphase": 0.0,
+        "Prophase": 0.0,
+        "S": 0.25,
+        "Telophase": 0.0
+      },
+      "test_macro_f1_before": 0.6027049938429538,
+      "test_macro_f1_after": 0.6053963242286978,
+      "test_accuracy_before": 0.7825817449248411,
+      "test_accuracy_after": 0.7833565783356579
+    },
+    {
+      "fold": 3,
+      "tuning_images": 15479,
+      "biases": {
+        "Anaphase": 0.0,
+        "G1": 0.25,
+        "G2": 0.0,
+        "Metaphase": 0.0,
+        "Prophase": 0.0,
+        "S": 0.25,
+        "Telophase": 0.0
+      },
+      "test_macro_f1_before": 0.6065923800982065,
+      "test_macro_f1_after": 0.6058941489104785,
+      "test_accuracy_before": 0.7976135130946846,
+      "test_accuracy_after": 0.7952890128622346
+    },
+    {
+      "fold": 4,
+      "tuning_images": 15562,
+      "biases": {
+        "Anaphase": 0.0,
+        "G1": 0.0,
+        "G2": 0.0,
+        "Metaphase": -1.25,
+        "Prophase": 0.0,
+        "S": 0.25,
+        "Telophase": 0.0
+      },
+      "test_macro_f1_before": 0.5494144572093236,
+      "test_macro_f1_after": 0.5500653931763403,
+      "test_accuracy_before": 0.7962188129552147,
+      "test_accuracy_after": 0.793584379358438
+    },
+    {
+      "fold": 5,
+      "tuning_images": 15516,
+      "biases": {
+        "Anaphase": 0.0,
+        "G1": 0.25,
+        "G2": 0.0,
+        "Metaphase": -0.75,
+        "Prophase": 0.0,
+        "S": 0.25,
+        "Telophase": 0.0
+      },
+      "test_macro_f1_before": 0.6601722680581981,
+      "test_macro_f1_after": 0.6515184709032257,
+      "test_accuracy_before": 0.7969936463660313,
+      "test_accuracy_after": 0.793584379358438
+    }
+  ]
+}

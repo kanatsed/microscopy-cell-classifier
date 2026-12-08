@@ -1,0 +1,21 @@
+# Data (1.6 GB, too big for git)
+data/
+
+# Model checkpoints
+models/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Virtual environments
+.venv*/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
